@@ -11,8 +11,17 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1768-merge-strings-alternately](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/1768-merge-strings-alternately/) | Easy |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 <!---LeetCode Topics End-->
