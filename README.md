@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0605-can-place-flowers](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0605-can-place-flowers/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 ## Math
@@ -26,4 +27,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0605-can-place-flowers](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0605-can-place-flowers/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0238-product-of-array-except-self/) | Medium |
 <!---LeetCode Topics End-->
