@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0283-move-zeroes](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0283-move-zeroes/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/1768-merge-strings-alternately/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -16,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0283-move-zeroes](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0283-move-zeroes/) | Easy |
 | [0605-can-place-flowers](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0605-can-place-flowers/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
 ## Math
