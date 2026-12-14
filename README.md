@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0011-container-with-most-water/) | Medium |
 | [0283-move-zeroes](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0283-move-zeroes/) | Easy |
 | [0392-is-subsequence](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0392-is-subsequence/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/1768-merge-strings-alternately/) | Easy |
@@ -18,6 +19,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0011-container-with-most-water/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0283-move-zeroes/) | Easy |
 | [0605-can-place-flowers](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0605-can-place-flowers/) | Easy |
@@ -29,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0011-container-with-most-water/) | Medium |
 | [0605-can-place-flowers](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0605-can-place-flowers/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 ## Prefix Sum
