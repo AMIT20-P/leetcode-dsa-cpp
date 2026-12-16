@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0242-valid-anagram/) | Easy |
+| [0383-ransom-note](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0383-ransom-note/) | Easy |
 | [0392-is-subsequence](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0392-is-subsequence/) | Easy |
 | [1768-merge-strings-alternately](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/1768-merge-strings-alternately/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
@@ -52,8 +53,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0242-valid-anagram/) | Easy |
+| [0383-ransom-note](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0383-ransom-note/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0242-valid-anagram/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0383-ransom-note](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0383-ransom-note/) | Easy |
 <!---LeetCode Topics End-->
