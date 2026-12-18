@@ -2,14 +2,18 @@ class Solution {
 public:
     int countKDifference(vector<int>& nums, int k) {
         int n=nums.size();
+        unordered_map<int,int> mp;
         int count=0;
         for(int i=0;i<n;i++){
-            for(int j=i+1;j<n;j++){
-                if(abs(nums[i]-nums[j])==k){
-                    count++;
-                }
-            }
+            int x=nums[i];
+
+            int a=x+k;
+            int b=x-k;
+            count+=mp[a];
+            count+=mp[b];
+            mp[x]++;
         }
+
         return count;
     }
 };
