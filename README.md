@@ -22,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0011-container-with-most-water/) | Medium |
+| [0033-search-in-rotated-sorted-array](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0283-move-zeroes/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -91,5 +92,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0704-binary-search](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0704-binary-search/) | Easy |
 <!---LeetCode Topics End-->
