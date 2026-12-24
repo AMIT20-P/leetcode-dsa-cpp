@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0033-search-in-rotated-sorted-array](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0035-search-insert-position/) | Easy |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0283-move-zeroes/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -97,5 +98,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0033-search-in-rotated-sorted-array](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0035-search-insert-position/) | Easy |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0081-search-in-rotated-sorted-array-ii/) | Medium |
 | [0704-binary-search](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0704-binary-search/) | Easy |
 <!---LeetCode Topics End-->
