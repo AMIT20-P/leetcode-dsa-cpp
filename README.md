@@ -42,6 +42,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0367-valid-perfect-square](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0367-valid-perfect-square/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
@@ -107,6 +108,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0240-search-a-2d-matrix-ii](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
+| [0367-valid-perfect-square](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0367-valid-perfect-square/) | Easy |
 | [0704-binary-search](https://github.com/AMIT20-P/leetcode-dsa-cpp/tree/main/0704-binary-search/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
